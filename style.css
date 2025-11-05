@@ -1,0 +1,62 @@
+body {
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eaf6ff; /* optional: light blue background */
+}
+
+.container {
+    padding: 20px 30px;
+    border: 2px solid #FF8888;
+    border-radius: 10px;
+    width: 320px;
+    background: #fff;
+}
+label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    display: block;
+}
+input[type="number"] {
+    width: 96%;
+    padding: 6px;
+    margin-bottom: 12px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+.result-label {
+    font-weight: bold;
+    font-size: 17px;
+    margin-top: 12px;
+}
+#result {
+    margin-bottom: 10px;
+    min-height: 22px;
+    font-weight: bold;
+}
+.btn {
+    padding: 7px 25px;
+    margin-right: 10px;
+    margin-top: 9px;
+    border-radius: 5px;
+    border: none;
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+}
+.btn-add {
+    background: #ff7766;
+}
+.btn-diff {
+    background: #6666ee;
+}
+.btn-mult {
+    background: #000000;
+}
+.btn-div {
+    background: #ffcc33;
+}

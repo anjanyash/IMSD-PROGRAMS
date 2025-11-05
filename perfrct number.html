@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        body {
+            background: radial-gradient(circle at 60% 40%, #000000 0%, #ff1900 100%);
+            color: #222;
+            text-align: center;
+            font-family: 'Poppins', Arial, sans-serif;
+            min-height: 100vh;
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            color: #ff5e62;
+            letter-spacing: 3px;
+            margin-top: 40px;
+            font-size: 2.7em;
+            font-weight: 700;
+            text-shadow: 0 2px 12px #fff7, 0 1px 0 #fff;
+        }
+        input {
+            height: 38px;
+            width: 260px;
+            border-radius: 8px;
+            border: 2px solid #ff9966;
+            text-align: center;
+            font-size: 1.1em;
+            margin-top: 18px;
+            box-shadow: 0 2px 8px #ff996633;
+            outline: none;
+            background: #fffbe7;
+            color: #222;
+            transition: border 0.2s, box-shadow 0.2s;
+        }
+        input:focus {
+            border: 2px solid #ff5e62;
+            box-shadow: 0 2px 16px #ff5e6299;
+        }
+        button {
+            height: 42px;
+            width: 160px;
+            border-radius: 8px;
+            background: linear-gradient(90deg, #ff9966, #ff5e62);
+            color: #fff;
+            font-size: 1.1em;
+            font-weight: 600;
+            border: none;
+            margin-top: 12px;
+            cursor: pointer;
+            box-shadow: 0 2px 8px #ff996633;
+            transition: background 0.2s, color 0.2s, transform 0.1s;
+        }
+        button:hover {
+            background: linear-gradient(90deg, #000000, #ff9966);
+            color: #fffbe7;
+            transform: scale(1.04);
+        }
+        #result {
+            font-size: 1.4em;
+            color: #ff8e909f;
+            margin-top: 28px;
+            min-height: 32px;
+            text-shadow: 0 1px 4px #fff7;
+        }
+        h2 {
+            margin-top: 32px;
+            color: #ff9966;
+            font-size: 1.2em;
+            letter-spacing: 1px;
+            font-weight: 500;
+        }
+    </style>
+    <script>
+        function checkPerfectNumber() {
+            let num = parseInt(document.getElementById("inputNumber").value);
+            if (isNaN(num) || num <= 0) {
+                document.getElementById("result").innerHTML = "Please enter a positive integer.";
+                return;
+            }
+            let sum = 0;
+            for (let i = 1; i <= num / 2; i++) {
+                if (num % i === 0) {
+                    sum += i;
+                }
+            }
+            if (sum === num) {
+                document.getElementById("result").innerHTML = num + " is a perfect number.";
+            } else {
+                document.getElementById("result").innerHTML = num + " is not a perfect number.";
+            }
+        }
+    </script>
+</head>
+<body>
+    <h1 style="text-align: center; color: rgb(0, 0, 0);">PERFECT NUMBER CHECKER</h1>
+    <input type="number" id="inputNumber" placeholder="Enter a number"><br><br>
+    <h2>RESULT:</h2>
+    <p id="result"></p>
+    <button onclick="checkPerfectNumber()">CHECK</button>
+</body>
+</html>
